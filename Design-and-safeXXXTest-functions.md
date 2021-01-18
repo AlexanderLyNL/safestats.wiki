@@ -12,3 +12,5 @@ safeXXXTest:
 - n
 - eValue > 1/alpha
 
+Discussion:
+- ciValue is this exploratory or not? Can go either. 
